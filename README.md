@@ -2,6 +2,9 @@
 
 # The ultimative guide for a good open source android experience
 
+## Annapurna
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
 ## Alternative Android OS
 
 | Name                                        | Device List                                                     | Min. Android Version |
